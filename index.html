@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Hospital Regional del Norte</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+        }
+
+        header {
+            background: #8B0000;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 40px;
+        }
+
+        header p {
+            font-size: 18px;
+        }
+
+        nav {
+            background: #b30000;
+            padding: 10px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 40px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            margin: 20px 0;
+            border-left: 6px solid #8B0000;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #8B0000;
+        }
+
+        footer {
+            background: #8B0000;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #8B0000;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            margin-top: 10px;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #a00000;
+        }
+
+        /* Estilos para la galería */
+        .galeria {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .galeria img {
+            width: 250px;
+            border-radius: 8px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .galeria img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Hospital Regional del Norte</h1>
+    <p>Cuidamos tu salud con humanidad y excelencia</p>
+</header>
+
+<nav>
+    <a href="#quienes">Quiénes Somos</a>
+    <a href="#mision">Misión</a>
+    <a href="#vision">Visión</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#galeria">Galería</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="quienes">
+    <div class="card">
+        <h2>¿Quiénes Somos?</h2>
+        <p>
+            El Hospital Regional del Norte es una institución comprometida con la salud de la comunidad,
+            ofreciendo atención médica integral, segura y de alta calidad. Contamos con personal altamente
+            capacitado y tecnología moderna para garantizar el bienestar de nuestros pacientes.
+        </p>
+    </div>
+</section>
+
+<section id="mision">
+    <div class="card">
+        <h2>Misión</h2>
+        <p>
+            Brindar servicios médicos integrales, seguros y de alta calidad con un enfoque humano, ético y profesional.
+            Atender oportunamente las necesidades de salud mediante equipos multidisciplinarios,
+            ofreciendo diagnósticos y tratamientos basados en evidencia científica.
+        </p>
+    </div>
+</section>
+
+<section id="vision">
+    <div class="card">
+        <h2>Visión</h2>
+        <p>
+            Ser un hospital líder en la región, reconocido por su excelencia médica,
+            innovación tecnológica y calidad humana, consolidándonos como un referente nacional en salud.
+        </p>
+    </div>
+</section>
+
+<section id="servicios">
+    <div class="card">
+        <h2>Servicios Médicos</h2>
+        <ul>
+            <li>Cardiología</li>
+            <li>Urología</li>
+            <li>Geriatría</li>
+            <li>Pediatría</li>
+            <li>Urgencias</li>
+            <li>Cirugía General</li>
+            <li>Oftalmología</li>
+            <li>Oncología</li>
+            <li>Ginecología</li>
+            <li>Traumatología</li>
+        </ul>
+    </div>
+</section>
+
+<section id="galeria">
+    <div class="card">
+        <h2>Galería</h2>
+        <div class="galeria">
+            <img src="https://hospitalangeles.com.gt/wp-content/uploads/2024/01/Sala-de-Emergencia-scaled.jpg" alt="Logo Hospital Regional del Norte">
+            <img src="https://www.hcmarbella.com/wp-content/uploads/2019/01/rayos_new-1000x660.jpg" alt="Render arquitectónico del hospital">
+            <img src="https://thumbs.dreamstime.com/b/sala-de-espera-del-hospital-con-sillas-muchas-284706372.jpg" alt="Sala de espera moderna">
+            <img src="https://media.istockphoto.com/id/505843073/photo/cute-baby-boy-at-doctors-office.jpg?s=612x612&w=0&k=20&c=22Vpsu692qSQhw1GPCppG68hlsMte5698aaM7zmnEpo=" alt="Área de consulta médica">
+            <img src="https://www.mccarthy.com/sites/default/files/styles/full_width_slide_tablet_landscape_2x/public/2023-04/St.-Jude-MC-PS-201.jpg?h=9782657d&itok=8R6xOCG9" alt="Quirófano equipado">
+        </div>
+    </div>
+</section>
+
+<section id="contacto">
+    <div class="card">
+        <h2>Contacto</h2>
+        <p><strong>Dirección:</strong> Francisco Javier Mina 1590, San Andrés, 26260 Cd Acuña, Coah., México</p>
+        <p><strong>Teléfono:</strong> 877 191 7001</p>
+
+        <a class="btn" href="https://www.instagram.com/hospital_regional_del_norte?igsh=YzVvcWduMzEzY3kx&utm_source=qr" target="_blank">
+            Visitar Instagram
+        </a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Hospital Regional del Norte - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
